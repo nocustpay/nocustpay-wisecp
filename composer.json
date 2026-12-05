@@ -1,0 +1,20 @@
+{
+    "name": "nocustpay/nocustpay-for-wisecp",
+    "description": "Accept crypto payments in WiseCP V5 through NoCustPay.",
+    "type": "project",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.2",
+        "nocustpay/nocustpay-php": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "NoCustPayWiseCp\\": "coremio/modules/Payment/NoCustPay/src/"
+        }
+    },
+    "config": {
+        "vendor-dir": "coremio/modules/Payment/NoCustPay/vendor",
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
